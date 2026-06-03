@@ -1,0 +1,47 @@
+# Python virtual environments
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Environment variables
+**/.env
+backend/.env
+
+# Node
+**/node_modules/
+
+# Tauri build output
+**/target/
+**/dist/
+**/.tauri/
+
+# YOLOv8 models
+**/*.pt
+
+# Snapshots
+snapshots/
+
+# Videos and large media
+*.MOV
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.MP4
+
+# Images at root
+*.png
+*.jpg
+*.jpeg
+*.PNG
+*.JPG
+
+# Database dumps
+*.sql
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

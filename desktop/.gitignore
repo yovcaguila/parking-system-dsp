@@ -1,0 +1,25 @@
+# Python
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/.env
+
+# Node
+**/node_modules/
+
+# Tauri build output
+**/target/
+**/dist/
+
+# YOLOv8 models
+**/*.pt
+
+# Snapshots
+snapshots/
+
+# Database
+*.sql
+
+# OS
+.DS_Store
+Thumbs.db
