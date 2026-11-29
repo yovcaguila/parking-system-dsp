@@ -45,3 +45,7 @@ snapshots/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Allow documentation screenshots
+!docs/screenshots/
+!docs/screenshots/*.png
