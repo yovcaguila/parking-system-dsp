@@ -1,0 +1,2 @@
+# Contributing
+Create a feature branch, keep changes focused, document configuration changes, and submit a pull request for team review. Run Python syntax checks, `npm run build`, and the relevant manual tests before merging. Never commit secrets, private footage, database files or unlicensed weights. Include test evidence and known limitations in the pull request. Use descriptive commit messages and update the changelog for user-visible changes.
