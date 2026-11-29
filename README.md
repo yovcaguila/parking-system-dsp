@@ -12,6 +12,46 @@ ParkSys is an academic parking management prototype combining digital image proc
 - Administrator tools for user creation, rate changes and cash reconciliation.
 - REST API, Socket.IO updates and local WebSocket video streams.
 
+## System screenshots
+
+Screenshots from the development prototype.
+
+### Login interface
+
+Sign-in screen for staff and administrators.
+
+![Login interface](docs/screenshots/login.png)
+
+### Admin shift reconciliation
+
+Displays expected and declared cash totals, variance and shift status.
+
+![Admin shift reconciliation](docs/screenshots/admin-reconciliation.png)
+
+### Parking rate configuration
+
+Allows administrators to update the hourly parking rate.
+
+![Parking rate configuration](docs/screenshots/admin-rates.png)
+
+### User management
+
+User creation and role listing.
+
+![User management](docs/screenshots/admin-users.png)
+
+### License plate detection
+
+Entry detection notification with editable plate text and confirmation.
+
+![License plate detection](docs/screenshots/plate-detection.png)
+
+### Staff dashboard
+
+Entry and exit camera controls, parked vehicle count and vehicle log.
+
+![Staff dashboard](docs/screenshots/staff-dashboard.png)
+
 ## Architecture
 ```mermaid
 flowchart LR
